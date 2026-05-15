@@ -129,4 +129,4 @@ Pages You Might Like for User 15: [101, 102, 103, 104, 105, ...]
 
 ## 👨‍💻 Author
 
-> Made with ❤️ as a learning project on social network graphs and recommendation systems.
+> Made with pateldarshan0225-sudo (Darshan Patel) as a learning project on social network graphs and recommendation systems.
